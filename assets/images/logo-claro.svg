@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 415 270" role="img" aria-labelledby="title">
+  <title id="title">Conceito Marcenaria</title>
+  <g fill="none" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M211 14 154 48v72l46 27v-36" stroke="#bd8150" stroke-width="7"/>
+    <path d="m179 65 32 19 58-32v95" stroke="#f8f6f2" stroke-width="7"/>
+  </g>
+  <text x="207.5" y="203" fill="#f8f6f2" font-family="Manrope,Arial,sans-serif" font-size="43" font-weight="400" letter-spacing="10" text-anchor="middle">CONCEITO</text>
+  <text x="207.5" y="251" fill="#f8f6f2" font-family="Manrope,Arial,sans-serif" font-size="13" font-weight="400" letter-spacing="9" text-anchor="middle">MARCENARIA</text>
+</svg>
